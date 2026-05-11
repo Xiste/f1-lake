@@ -49,7 +49,7 @@ class CollectResults:
             return False
         
         self.save_data(df, year, gp, mode)
-        time.sleep(1)
+        time.sleep(3)
         return True
 
 
@@ -64,7 +64,7 @@ class CollectResults:
         for year in self.years:
             print(f"Coletando dados do ano {year}")
             self.process_year_modes(year)
-            time.sleep(10)
+            time.sleep(20)
 
 
 # %%
